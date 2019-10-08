@@ -45,15 +45,23 @@
     cadeia t1
     cadeia t2, t3, t4
 
-# Logico
+# Lógico / Logico
 
 | Expressão | Portugol Studio | VisualG | Portugol IDE |
 |-----------|-----------------|---------|--------------|
+| lógico    | Inválido        |         | Válido       |
 | logico    | Válido          | Válido  | Válido       |
 
-`logico` (sem acento) declara `n` variáveis cujo valor pode ser `verdadeiro` ou `falso`, popularmente conhecido como `boolean` (Booleano) em outras linguagens de programação.
+`lógico` declara `n` variáveis cujo valor pode ser `verdadeiro` ou `falso`, popularmente conhecido como `boolean` (Booleano) em outras linguagens de programação.
 
 ## Exemplos de Uso
 
+### Todas as IDEs
+
     logico l1
     logico l1, l2, l3
+
+### Portugol IDE
+
+    lógico l1
+    lógico l1, l2, l3
