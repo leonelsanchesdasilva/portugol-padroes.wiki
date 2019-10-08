@@ -23,3 +23,19 @@
 
     real r1
     real r2, r3, r4
+
+# Texto / Cadeia
+
+| Expressão | Portugol Studio | VisualG | Portugol IDE |
+|-----------|-----------------|---------|--------------|
+| texto     | Inválido        | Válido  | Válido       |
+| cadeia    | Válido          |         | Inválido     |
+
+`texto`, ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
+
+## Exemplos de uso
+
+### Portugol IDE
+
+    texto t1
+    texto t2, t3, t4
