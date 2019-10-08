@@ -1,6 +1,6 @@
 Para fins de categorização, o léxico da linguagem será dividido em:
 
-* Tipos de Dados;
+* [[Tipos de Dados]];
 * Operadores;
 * Operações Básicas;
 * Demais Operações. 
