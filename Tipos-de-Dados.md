@@ -39,3 +39,21 @@
 
     texto t1
     texto t2, t3, t4
+
+### Portugol Studio
+
+    cadeia t1
+    cadeia t2, t3, t4
+
+# Logico
+
+| Expressão | Portugol Studio | VisualG | Portugol IDE |
+|-----------|-----------------|---------|--------------|
+| logico    | Válido          | Válido  | Válido       |
+
+`logico` (sem acento) declara `n` variáveis cujo valor pode ser `verdadeiro` ou `falso`, popularmente conhecido como `boolean` (Booleano) em outras linguagens de programação.
+
+## Exemplos de Uso
+
+    logico l1
+    logico l1, l2, l3
