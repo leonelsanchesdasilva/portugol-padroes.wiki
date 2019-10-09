@@ -40,15 +40,36 @@
         teste1: real
         teste2, teste3, teste4: real
 
+# Caracter
+
+| Expressão | Portugol Studio | VisualG  | Portugol IDE |
+|-----------|-----------------|----------|--------------|
+| caracter  | Válido          | Válido   | Válido       |
+
+`caracter` declara `n` variáveis que são caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
+
+## Exemplos de uso
+
+### Portugol IDE e Portugol Studio
+
+    caracter r1
+    caracter r2, r3, r4
+
+### VisualG
+
+    var 
+        teste1: caracter
+        teste2, teste3, teste4: caracter
+
 # Texto / Cadeia / Caractere
 
 | Expressão | Portugol Studio | VisualG  | Portugol IDE |
 |-----------|-----------------|----------|--------------|
 | texto     | Inválido        | Inválido | Válido       |
 | cadeia    | Válido          | Inválido | Inválido     |
-| caractere |                 | Válido   |              |
+| caractere | Inválido        | Válido   | Inválido     |
 
-`texto` (no Portugol IDE), `caractere` (no VisualG) ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
+`texto` (no Portugol IDE), `caractere` (no VisualG, não confundir com `caracter`) ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
 
 ## Exemplos de uso
 
@@ -94,3 +115,21 @@
     var 
         teste1: logico
         teste2, teste3, teste4: logico
+
+# Vazio / Nada
+
+| Expressão | Portugol Studio | VisualG  | Portugol IDE |
+|-----------|-----------------|----------|--------------|
+| vazio     | Válido          | Inválido | Inválido     |
+| nada      | Inválido        | Inválido | Inválido     |
+
+`vazio` (no Portugol Studio), ou `nada` (alguns compiladores) declara `n` variáveis do tipo `vazio` ou `nada`, respectivamente. Popularmente conhecido como `void` em linguagens de programação da família C, como C, C++ e C#. 
+
+Normalmente não é usado para armazenar valores, e sim para definir o tipo de retorno de uma função ou método. 
+
+## Exemplos de Uso
+
+### Portugol Studio
+
+    vazio v1
+    vazio v1, v2, v3
