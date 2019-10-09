@@ -19,3 +19,15 @@ Nas implementações do Portugol Studio e em alguns compiladores de Portugol, o 
 
     inteiro numero
     numero = 10
+
+# Aritméticos
+
+Operadores aritméticos, como o nome sugere, vêm de um ramo clássico e elementar da matemática. Estão presentes em quase todas as linguagens de programação.
+
+## Adição
+
+A adição funciona com pelo menos dois operandos, que podem ser inteiros e/ou reais. O resultado de uma adição é um número que corresponde à soma desses operados. Este número pode ser do tipo `inteiro`, se os dois operandos são do tipo `inteiro`, ou `real`, se pelo menos um operando é `real`. 
+
+    12 + 34 // Retorna 46, `inteiro`
+    12 + 34.5 // Retorna 46.5, `real`
+    12.5 + 34.5 // Retorna 47, `real`
