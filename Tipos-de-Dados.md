@@ -8,8 +8,16 @@
 
 ## Exemplos de uso
 
+### Portugol IDE e Portugol Studio
+
     inteiro a
     inteiro b, c, d
+
+### VisualG
+
+    var 
+        teste1: inteiro
+        teste2, teste3, teste4: inteiro
 
 # Real
 
@@ -21,17 +29,26 @@
 
 ## Exemplos de uso
 
+### Portugol IDE e Portugol Studio
+
     real r1
     real r2, r3, r4
 
-# Texto / Cadeia
+### VisualG
 
-| Expressão | Portugol Studio | VisualG | Portugol IDE |
-|-----------|-----------------|---------|--------------|
-| texto     | Inválido        | Válido  | Válido       |
-| cadeia    | Válido          |         | Inválido     |
+    var 
+        teste1: real
+        teste2, teste3, teste4: real
 
-`texto`, ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
+# Texto / Cadeia / Caractere
+
+| Expressão | Portugol Studio | VisualG  | Portugol IDE |
+|-----------|-----------------|----------|--------------|
+| texto     | Inválido        | Inválido | Válido       |
+| cadeia    | Válido          | Inválido | Inválido     |
+| caractere |                 | Válido   |              |
+
+`texto` (no Portugol IDE), `caractere` (no VisualG) ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
 
 ## Exemplos de uso
 
@@ -45,18 +62,24 @@
     cadeia t1
     cadeia t2, t3, t4
 
+### VisualG
+
+    var 
+        teste1: caractere
+        teste2, teste3, teste4: caractere
+
 # Lógico / Logico
 
-| Expressão | Portugol Studio | VisualG | Portugol IDE |
-|-----------|-----------------|---------|--------------|
-| lógico    | Inválido        |         | Válido       |
-| logico    | Válido          | Válido  | Válido       |
+| Expressão | Portugol Studio | VisualG  | Portugol IDE |
+|-----------|-----------------|----------|--------------|
+| lógico    | Inválido        | Inválido | Válido       |
+| logico    | Válido          | Válido   | Válido       |
 
 `lógico` declara `n` variáveis cujo valor pode ser `verdadeiro` ou `falso`, popularmente conhecido como `boolean` (Booleano) em outras linguagens de programação.
 
 ## Exemplos de Uso
 
-### Todas as IDEs
+### Portugol IDE e Portugol Studio
 
     logico l1
     logico l1, l2, l3
@@ -65,3 +88,9 @@
 
     lógico l1
     lógico l1, l2, l3
+
+### VisualG
+
+    var 
+        teste1: logico
+        teste2, teste3, teste4: logico
