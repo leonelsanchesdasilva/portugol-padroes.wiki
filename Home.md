@@ -4,7 +4,7 @@ Este projeto de padrões do Portugol é uma espécie de hobby, já que queria ap
 
 A ideia aqui é definir um ou mais padrões de linguagem, mas de forma que qualquer pessoa possa escrever um compilador ou um interpretador para ela.
 
-A linguagem tem, oficialmente, dois criadores: [António Manso], do [Instituto Politécnico de Tomar](https://ipt.pt), e [Antonio Carlos Nicolodi](https://visualg3.com.br/o-professor-antonio/), várias instituições, e a primeira versão, segundo a Wikipédia, data de 1983.
+A linguagem tem, oficialmente, dois criadores: [António Manso], do [Instituto Politécnico de Tomar](https://ipt.pt), Claudio Morgado de Souza e [Antonio Carlos Nicolodi](https://visualg3.com.br/o-professor-antonio/), várias instituições, e a primeira versão, segundo a Wikipédia, data de 1983.
 
 Por ser uma linguagem mais voltada ao ensino de programação, as implementações mais populares são dentro de ambientes integrados de desenvolvimento (IDEs), como o [VisualG](https://visualg3.com.br/baixar-o-visualg3-0/), o [Portugol Studio](http://lite.acad.univali.br/portugol/) e o [Portugol IDE](http://orion.ipt.pt/~manso/Portugol/download/23/portugol23.zip). Nestes casos não há geração de binários, o código não é compilado. O que existe é a interpretação do código em um ambiente fácil de depuração (debug).
 
