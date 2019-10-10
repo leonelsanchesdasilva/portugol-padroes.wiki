@@ -44,10 +44,10 @@ Assim como a adição, a subtração funciona com dois operandos, sendo o result
 
 ### Exemplos
 
-   25 - 15 // Retorna 10, `inteiro`
-   25 - 12.5 // Retorna 9.5, `real`
-   25.5 - 27 // Retorna -1.5, `real`
-   25.5 - 17.5 // Retorna 8, `real`
+    25 - 15 // Retorna 10, `inteiro`
+    25 - 12.5 // Retorna 9.5, `real`
+    25.5 - 27 // Retorna -1.5, `real`
+    25.5 - 17.5 // Retorna 8, `real`
 
 ## Multiplicação
 
@@ -65,7 +65,18 @@ A divisão funciona com dois operandos e o resultado é igual ao número que sep
 
 Na divisão usando operandos inteiros, o resultado será inteiro, havendo ou não resto da divisão, e o resto da divisão não é obtido como resultado. Na divisão usando pelo menos um operando real, o resultado será real e poderá ter uma parte decimal infinita ou não.
 
-### Exemplos:
+### Exemplos
 
     10 / 5 // Retorna 2, `inteiro`
     10 / 3.0 // Retorna 3.3333333333333335, `real`
+
+## Módulo
+
+A operação de módulo funciona com dois operandos e o resultado é igual ao resto da divisão do primeiro operando pelo segundo. 
+
+A operação de módulo trabalha apenas com números inteiros.
+
+### Exemplos
+
+    8 % 2 // Retorna 0, `inteiro`
+    5 % 3 // Retorna 2, `inteiro`
