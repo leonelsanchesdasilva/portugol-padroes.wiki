@@ -2,7 +2,7 @@
 
 | Expressão | Portugol Studio | VisualG | Portugol IDE |
 |-----------|-----------------|---------|--------------|
-| inteiro   | Válido          | Válido  | Válido       |
+| inteiro   | Válida          | Válida  | Válida       |
 
 `inteiro` declara `n` variáveis inteiras, ou seja, sem parte decimal. As variáveis devem ser separadas por vírgula quando mais de uma variável é declarada na mesma linha.
 
@@ -23,7 +23,7 @@
 
 | Expressão | Portugol Studio | VisualG | Portugol IDE |
 |-----------|-----------------|---------|--------------|
-| real      | Válido          | Válido  | Válido       |
+| real      | Válida          | Válida  | Válida       |
 
 `inteiro` declara `n` variáveis reais, ou seja, com parte decimal. As variáveis devem ser separadas por vírgula quando mais de uma variável é declarada na mesma linha.
 
@@ -44,7 +44,7 @@
 
 | Expressão | Portugol Studio | VisualG  | Portugol IDE |
 |-----------|-----------------|----------|--------------|
-| caracter  | Válido          | Válido   | Válido       |
+| caracter  | Válida          | Válida   | Válida       |
 
 `caracter` declara `n` variáveis que são caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
 
@@ -65,9 +65,9 @@
 
 | Expressão | Portugol Studio | VisualG  | Portugol IDE |
 |-----------|-----------------|----------|--------------|
-| texto     | Inválido        | Inválido | Válido       |
-| cadeia    | Válido          | Inválido | Inválido     |
-| caractere | Inválido        | Válido   | Inválido     |
+| texto     | Inválida        | Inválida | Válida       |
+| cadeia    | Válida          | Inválida | Inválida     |
+| caractere | Inválida        | Válida   | Inválida     |
 
 `texto` (no Portugol IDE), `caractere` (no VisualG, não confundir com `caracter`) ou `cadeia` (no Portugol Studio), declara `n` variáveis que são sequências de caracteres, popularmente conhecidas como `string` em outras linguagens de programação. São, basicamente, vetores de caracteres com algumas capacidades adicionais.
 
@@ -93,8 +93,8 @@
 
 | Expressão | Portugol Studio | VisualG  | Portugol IDE |
 |-----------|-----------------|----------|--------------|
-| lógico    | Inválido        | Inválido | Válido       |
-| logico    | Válido          | Válido   | Válido       |
+| lógico    | Inválida        | Inválida | Válida       |
+| logico    | Válida          | Válida   | Válida       |
 
 `lógico` declara `n` variáveis cujo valor pode ser `verdadeiro` ou `falso`, popularmente conhecido como `boolean` (Booleano) em outras linguagens de programação.
 
@@ -120,8 +120,8 @@
 
 | Expressão | Portugol Studio | VisualG  | Portugol IDE |
 |-----------|-----------------|----------|--------------|
-| vazio     | Válido          | Inválido | Inválido     |
-| nada      | Inválido        | Inválido | Inválido     |
+| vazio     | Válida          | Inválida | Inválida     |
+| nada      | Inválida        | Inválida | Inválida     |
 
 `vazio` (no Portugol Studio), ou `nada` (alguns compiladores) declara `n` variáveis do tipo `vazio` ou `nada`, respectivamente. Popularmente conhecido como `void` em linguagens de programação da família C, como C, C++ e C#. 
 
