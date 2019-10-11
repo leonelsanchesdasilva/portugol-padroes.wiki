@@ -25,7 +25,20 @@ As versões do Portugol Studio e Portugol IDE aceitam algumas sequências especi
     escreva("Olá Mundo!", "\nTeste!")
     escreva("Olá Mundo!", "\t", "Teste!")
 
-Resultado:
+Resultado em Console:
 
     Olá Mundo!Olá Mundo!Teste!Olá Mundo!
     Teste!Olá Mundo!	Teste!
+
+### Portugol IDE
+
+    escrever "Olá Mundo!"
+    escrever "Olá Mundo!", "Teste!"
+    escrever "Olá Mundo!", "\nTeste!"
+    escrever "\t", "Olá Mundo!", "\nTeste!"
+
+Resultado em Console:
+
+    Olá Mundo!Olá Mundo!Teste!Olá Mundo!
+    Teste!	Olá Mundo!
+    Teste!
