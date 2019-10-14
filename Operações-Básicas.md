@@ -53,3 +53,25 @@ Resultado em Console:
 `leia` (Portugol Studio e VisualG), ou `ler` (Portugol IDE) é uma função que recebe `n` argumentos separados por vírgula, sendo cada um dos argumentos uma variável já declarada anteriormente no código do programa, e pede ao usuário em console que as defina. 
 
 Ao informar os valores das variáveis, o usuário deve separá-las por espaço.
+
+## Exemplos
+
+### Portugol Studio
+
+    inteiro a, b, c
+    leia(a)
+    leia(b, c)
+
+    escreva(a)
+    escreva(b)
+    escreva(c)
+
+### Portugol IDE
+
+    inteiro a, b, c
+    ler a
+    ler b, c
+
+    escrever a
+    escrever b
+    escrever c
