@@ -56,3 +56,19 @@ A declaração de um vetor é semelhante a uma variável simples, com a diferen�
     inteiro vetor[10]
 
 #### VisualG
+
+# Constantes
+
+Assim como variáveis, constantes são caracterizadas por ter um nome e armazenar um valor em memória. A diferença é que, uma vez definido, o valor de uma constante não pode mais ser alterado durante o restante do programa. Outra diferença é que o valor de uma constante precisa ser necessariamente definido no momento da sua declaração. No caso de variáveis, cada variável pode ser declarada em uma linha e ter seu valor definido ou não no momento da declaração.
+
+Constantes não existem em todos os dialetos de Portugol, como no VisualG, por exemplo. Entre outros dialetos, não há um consenso sobre a palavra reservada. No Portugol IDE, usa-se a palavra literal, `constante`. No Portugol Studio, usa-se `const`. 
+
+## Exemplos de Declaração de Constantes
+
+### Portugol Studio
+
+    const inteiro c1 = 1
+
+### Portugol IDE
+
+    constante inteiro c1 <- 1
