@@ -80,3 +80,19 @@ A operação de módulo trabalha apenas com números inteiros.
 
     8 % 2 // Retorna 0, `inteiro`
     5 % 3 // Retorna 2, `inteiro`
+
+# Lógicos
+
+Operadores lógicos vêm de outro ramo da matemática: a álgebra, especialmente a álgebra elementar, que rege os princípios básicos da programação. Todas as linguagens de programação implementam, seja por formas primitivas ou sofisticadas, algum nível de lógica matemática. Em lógica matemática, a resolução de uma expressão pode resultar em apenas dois valores possíveis: verdadeiro e falso. Considerando que a implementação física de estruturas computacionais é feita considerando dois estados - passando corrente elétrica ou não em um circuito, estrutura magnetizada ou não em uma unidade de armazenamento de dados, etc -, pode-se dizer que a implementação física de um computador segue à risca os modelos clássicos de lógica matemática.
+
+Para cada operador apresentado, será discutido também os princípios de cada operação lógica.
+
+## Disjunção (`E`)
+
+Em lógica, uma operação de disjunção terá resultado verdadeiro se os dois operandos forem verdadeiros. O resultado  da operação será falso se um dos operadores for falso. 
+
+Suponha duas sentenças:
+
+"O universo é infinito" e "O ser humano é mortal". Se construirmos uma frase juntando as duas primeiras frases, "O universo é infinito e o ser humano é imortal", a frase é logicamente verdadeira. Agora, se montarmos uma frase modificando o primeiro operando (frase) para ser falso, teremos "O universo é finito e o ser humano é mortal". Por mais que "o ser humano é mortal" seja uma afirmação logicamente verdadeira, a afirmação como um todo é logicamente falsa.
+
+Da mesma forma, em Portugol, suponha dois operandos do tipo [Lógico](https://github.com/leonelsanchesdasilva/portugol-padroes/wiki/Tipos-de-Dados#l%C3%B3gico--logico). 
