@@ -42,3 +42,17 @@ Para mudar o valor de uma variável, usa-se o [operador de atribuição](https:/
     escreva(numero) // Deverá escrever '10' no console
     numero = numero + 30
     escreva(numero) // Deverá escrever '40' no console
+
+## Vetores
+
+Vetores são variáveis com capacidade de armazenar 0 ou mais valores. São úteis em ocasiões em que é necessário executar uma lógica com múltiplos valores. 
+
+A declaração de um vetor é semelhante a uma variável simples, com a diferença de que um número de posições deve ser informado entre colchetes, após o nome da variável.
+
+### Exemplos de Declaração de Vetores
+
+#### Portugol Studio e Portugol IDE
+
+    inteiro vetor[10]
+
+#### VisualG
