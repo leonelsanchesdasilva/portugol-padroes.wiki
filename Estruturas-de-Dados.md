@@ -13,6 +13,11 @@ Para declarar variáveis no Portugol Studio e no Portugol IDE, o começo da linh
     inteiro n1
     real r1, r2, r3
 
+## Portugol IDE
+
+    variavel inteiro n1
+    variavel real r1, r2, r3
+
 ## VisualG
 
     Var
