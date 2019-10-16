@@ -12,6 +12,7 @@ Nas implementações do Portugol Studio e em alguns compiladores de Portugol, o 
 
     inteiro numero
     numero <- 10
+    inteiro n1 <- 1, n2 <- 2, n3 <- 3
 
 ### VisualG
 
@@ -19,6 +20,7 @@ Nas implementações do Portugol Studio e em alguns compiladores de Portugol, o 
 
     inteiro numero
     numero = 10
+    inteiro n1 = 1, n2 = 2, n3 = 3
 
 # Aritméticos
 
@@ -93,6 +95,22 @@ Em lógica, uma operação de disjunção terá resultado verdadeiro se os dois 
 
 Suponha duas sentenças:
 
-"O universo é infinito" e "O ser humano é mortal". Se construirmos uma frase juntando as duas primeiras frases, "O universo é infinito e o ser humano é imortal", a frase é logicamente verdadeira. Agora, se montarmos uma frase modificando o primeiro operando (frase) para ser falso, teremos "O universo é finito e o ser humano é mortal". Por mais que "o ser humano é mortal" seja uma afirmação logicamente verdadeira, a afirmação como um todo é logicamente falsa.
+"O universo é infinito" e "O ser humano é mortal". Se construirmos uma frase juntando as duas primeiras frases, "O universo é infinito e o ser humano é mortal", a frase é logicamente verdadeira. Agora, se montarmos uma frase modificando o primeiro operando (frase) para ser falso, teremos "O universo é finito e o ser humano é mortal". Por mais que "o ser humano é mortal" seja uma afirmação logicamente verdadeira, a afirmação como um todo é logicamente falsa.
 
-Da mesma forma, em Portugol, suponha dois operandos do tipo [Lógico](https://github.com/leonelsanchesdasilva/portugol-padroes/wiki/Tipos-de-Dados#l%C3%B3gico--logico). 
+Da mesma forma, em Portugol, suponha dois operandos do tipo [Lógico](https://github.com/leonelsanchesdasilva/portugol-padroes/wiki/Tipos-de-Dados#l%C3%B3gico--logico), `universoInfinito` e `serHumanoMortal`. Atribuímos a eles o valor `verdadeiro` e podemos usar o operador `e` da seguinte forma:
+
+### Portugol IDE
+
+    logico universoInfinito <- verdadeiro, serHumanoMortal <- verdadeiro
+    escrever universoInfinito e serHumanoMortal
+
+### Portugol Studio
+
+    logico universoInfinito = verdadeiro, serHumanoMortal = verdadeiro
+    escreva(universoInfinito e serHumanoMortal)
+
+### Resposta em Console
+
+    verdadeiro
+
+Ainda, podemos definir outras duas variáveis, `nenhumMamiferoBotaOvos` ([falso](https://pt.wikipedia.org/wiki/Ornitorrinco))...
