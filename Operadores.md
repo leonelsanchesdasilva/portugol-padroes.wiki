@@ -113,4 +113,30 @@ Da mesma forma, em Portugol, suponha dois operandos do tipo [Lógico](https://gi
 
     verdadeiro
 
-Ainda, podemos definir outras duas variáveis, `nenhumMamiferoBotaOvos` ([falso](https://pt.wikipedia.org/wiki/Ornitorrinco))...
+Ainda, podemos definir outras duas variáveis, `nenhumMamiferoBotaOvos` ([falso](https://pt.wikipedia.org/wiki/Ornitorrinco)) e `virusSaoMaioresQueBacterias` (falso) e combiná-las a título de exemplo.
+
+### Portugol IDE
+
+    logico universoInfinito <- verdadeiro, serHumanoMortal <- verdadeiro
+    logico nenhumMamiferoBotaOvos <- falso, virusSaoMaioresQueBacterias <- falso
+    escrever universoInfinito e serHumanoMortal
+    escrever universoInfinito e nenhumMamiferoBotaOvos
+    escrever virusSaoMaioresQueBacterias e serHumanoMortal
+    escrever virusSaoMaioresQueBacterias e nenhumMamiferoBotaOvos
+
+### Portugol Studio
+
+    logico universoInfinito = verdadeiro, serHumanoMortal = verdadeiro
+    logico nenhumMamiferoBotaOvos = falso, virusSaoMaioresQueBacterias = falso
+    escreva(universoInfinito e serHumanoMortal)
+    escreva(universoInfinito e nenhumMamiferoBotaOvos)
+    escreva(virusSaoMaioresQueBacterias e serHumanoMortal)
+    escreva(virusSaoMaioresQueBacterias e nenhumMamiferoBotaOvos)
+
+
+### Resposta em Console
+
+    verdadeiro
+    falso
+    falso
+    falso
