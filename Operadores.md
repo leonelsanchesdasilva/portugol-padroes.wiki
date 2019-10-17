@@ -191,3 +191,21 @@ Por mais que "Nenhum mamífero bota ovos" seja uma afirmação falsa, o resultad
     verdadeiro
     verdadeiro
     falso
+
+## Negação (`nao`)
+
+Uma operação de negação, em lógica matemática, recebe um operando - que pode ser também uma expressão que resulta em um valor lógico, ou seja, `verdadeiro` ou `falso` - e inverte o seu valor. 
+
+### Portugol IDE
+
+    logico minhaVariavel <- falso
+    escrever nao minhaVariavel
+
+### Portugol Studio
+
+    logico minhaVariavel = falso
+    escreva(nao(minhaVariavel))
+
+### Resposta em Console
+
+    verdadeiro
