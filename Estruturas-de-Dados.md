@@ -40,6 +40,14 @@ Para mudar o valor de uma variável, usa-se o [operador de atribuição](https:/
 
 ### VisualG
 
+    var
+        numero: inteiro
+    inicio
+        numero := 10
+        escreva(numero)  // Deverá escrever '10' no console
+        numero := numero + 30
+        escreva(numero)  // Deverá escrever '40' no console
+
 ### Portugol Studio
 
     inteiro numero
@@ -62,11 +70,14 @@ A declaração de um vetor é semelhante a uma variável simples, com a diferen�
 
 #### VisualG
 
+    var
+        meu_vetor: vetor [1..10] de inteiro
+
 # Constantes
 
 Assim como variáveis, constantes são caracterizadas por ter um nome e armazenar um valor em memória. A diferença é que, uma vez definido, o valor de uma constante não pode mais ser alterado durante o restante do programa. Outra diferença é que o valor de uma constante precisa ser necessariamente definido no momento da sua declaração. No caso de variáveis, cada variável pode ser declarada em uma linha e ter seu valor definido ou não no momento da declaração.
 
-Constantes não existem em todos os dialetos de Portugol, como no VisualG, por exemplo. Entre outros dialetos, não há um consenso sobre a palavra reservada. No Portugol IDE, usa-se a palavra literal, `constante`. No Portugol Studio, usa-se `const`. 
+Entre os dialetos de Portugol, não há um consenso sobre a palavra reservada (ou se deve-se usar uma palavra reservada). No Portugol IDE, usa-se a palavra literal, `constante`. No Portugol Studio, usa-se `const`. No VisualG, usa-se o operador de seta para a esquerda (`<-`), exatamente o mesmo usado para atribuição de variáveis no Portugol IDE, e a atribuição é feita para uma variável, que passa a ser constante após a atribuição.
 
 ## Exemplos de Declaração de Constantes
 
@@ -77,3 +88,10 @@ Constantes não existem em todos os dialetos de Portugol, como no VisualG, por e
 ### Portugol IDE
 
     constante inteiro c1 <- 1
+
+### VisualG
+
+    var
+        c1: inteiro
+    inicio
+        c1 <- 1
