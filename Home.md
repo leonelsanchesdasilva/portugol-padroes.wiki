@@ -17,3 +17,10 @@ Aqui me dedico a estudar todas essas implementações, bem como mapear variaçõ
 Portugol possui uma variedade de dialetos cujas diferenças só podem ser observadas ao se usar interpretadores e compiladores diferentes. Cada dialeto se parece com outras linguagens de programação que já existem, como C, Delphi e Java. Portanto, escrever um código em Portugol em uma IDE faz este código automaticamente incompatível com qualquer outra IDE.
 
 Um dos objetivos dessa documentação é também conseguir definir uma gramática natural, o mais próximo possível do português.
+
+Dialetos conhecidos de Portugol são: 
+
+- [VisualG](https://visualg3.com.br)
+- [Portugol Studio/LITE UNIVALI](http://lite.acad.univali.br/portugol/)
+- [António Manso/IPT](http://orion.ipt.pt/~manso/Portugol/index.html)
+- [G-Portugol](https://en.calameo.com/read/0004099991ff5c615c566)
