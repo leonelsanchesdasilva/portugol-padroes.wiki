@@ -34,9 +34,26 @@ fimpara
 fimalgoritmo
 ```
 
-Espaços e indentaç!ao foram removidos para demonstrar, de maneira minimalista, o que um algoritmo em VisuAlg precisa ter para funcionar. 
+Espaços e indentação foram removidos para demonstrar, de maneira minimalista, o que um algoritmo em VisuAlg precisa ter para funcionar. 
 
-O avaliador sintático é sensível a quebras de linha e ponto-e-vírgula é opcional.  
+O avaliador sintático é sensível a quebras de linha. Por exemplo, escrevendo o exemplo anterior numa linha só causa erros:
+
+```
+algoritmo "ola-mundo" var a: inteiro inicio para a de 1 ate 20 faca escreva (a:3) fimpara fimalgoritmo
+```
+
+Da mesma forma, certas expressões requerem palavras-chave e identificadores na mesma linha. Por exemplo, `algoritmo <identificador>`:
+
+```
+algoritmo
+"ola-mundo" // Levanta erro
+```
+
+```
+algoritmo "ola-mundo" // Funciona sem erros
+```
+
+O ponto-e-vírgula é opcional. 
 
 ## [Portugol Studio/LITE UNIVALI](http://lite.acad.univali.br/portugol/)
 
