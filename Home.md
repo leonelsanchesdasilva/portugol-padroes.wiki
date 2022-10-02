@@ -20,7 +20,26 @@ Um dos objetivos dessa documentação é também conseguir definir uma gramátic
 
 Dialetos conhecidos de Portugol são: 
 
-- [VisualG](https://visualg3.com.br)
-- [Portugol Studio/LITE UNIVALI](http://lite.acad.univali.br/portugol/)
-- [António Manso/IPT](http://orion.ipt.pt/~manso/Portugol/index.html)
-- [G-Portugol](https://en.calameo.com/read/0004099991ff5c615c566)
+## [VisuAlg](https://visualg3.com.br)
+
+VisuAlg é um dialeto baseado em Pascal e Delphi. Um exemplo de implementação está abaixo:
+
+```
+algoritmo "ola-mundo"
+var a: inteiro
+inicio
+para a de 1 ate 20 faca
+escreva (a:3)
+fimpara
+fimalgoritmo
+```
+
+Espaços e indentaç!ao foram removidos para demonstrar, de maneira minimalista, o que um algoritmo em VisuAlg precisa ter para funcionar. 
+
+O avaliador sintático é sensível a quebras de linha e ponto-e-vírgula é opcional.  
+
+## [Portugol Studio/LITE UNIVALI](http://lite.acad.univali.br/portugol/)
+
+## [António Manso/IPT](http://orion.ipt.pt/~manso/Portugol/index.html)
+
+## [G-Portugol](https://en.calameo.com/read/0004099991ff5c615c566)
