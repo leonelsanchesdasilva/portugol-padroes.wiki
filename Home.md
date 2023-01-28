@@ -57,6 +57,8 @@ O ponto-e-vírgula é opcional.
 
 ## [Portugol Studio/LITE UNIVALI](http://lite.acad.univali.br/portugol/)
 
+Portugol Studio é um dialeto baseado em Java, e escrito em Java. 
+
 ## [António Manso/IPT](http://orion.ipt.pt/~manso/Portugol/index.html)
 
 ## [G-Portugol](https://en.calameo.com/read/0004099991ff5c615c566)
