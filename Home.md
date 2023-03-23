@@ -96,7 +96,7 @@ VisuAlg tem duas bibliotecas de funções: uma para funções numéricas, algéb
 
  - `Asc(s : caracter)` - Retorna um inteiro com o código ASCII do primeiro caracter da expressão.
  - `Carac(c : inteiro)` - Retorna o caracter cujo código ASCII corresponde à expressão.
- - `Caracpnum(c : caracter)` - Retorna o inteiro ou real representado pela expressão. Corresponde a StrToTin() ou StrToFloat() do Delphi, Val() do Basic ou Clipper, etc.
+ - `Caracpnum(c : caracter)` - Retorna o inteiro ou real representado pela expressão. Corresponde a `StrToInt()` ou `StrToFloat()` do Delphi, `Val()` do Basic ou Clipper, etc.
  - `Compr(c : caracter)` - Retorna um inteiro contendo o comprimento (quantidade de caracteres) da expressão.
  - `Copia(c : caracter; p, n : inteiro)` - Retorna um valor do tipo caracter contendo uma cópia parcial da expressão, a partir do caracter p, contendo n caracteres. Os caracteres são numerados da esquerda para a direita, começando de 1. Corresponde a `Copy()` do Delphi, `Mid$()` do Basic ou `Substr()` do Clipper.
  - `Maiusc(c : caracter)` - Retorna um valor caracter contendo a expressão em maiúsculas.
